@@ -1,4 +1,4 @@
-package com.heldertheking.examplemod;
+package com.heldertheking.mapcolorexport;
 
 import org.slf4j.Logger;
 
